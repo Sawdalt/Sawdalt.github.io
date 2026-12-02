@@ -208,3 +208,112 @@ form .btn { align-self: flex-start; margin-top: 8px; }
   .skills, .contact-inner { grid-template-columns: 1fr; }
   .container { padding: 0 20px; }
 }
+
+/* ===== PROJECT CARD LINK (home page) ===== */
+.card-link { font-weight: 600; color: var(--forest); text-decoration: none; }
+.card-link:hover { color: var(--olive); }
+
+/* ===== PROJECT PAGES ===== */
+.project-page { padding-top: 48px; padding-bottom: 96px; }
+.back-link { display: inline-block; margin-bottom: 32px; font-weight: 600; color: var(--muted); text-decoration: none; }
+
+/* Sidebar + content side by side; the sidebar stacks on top on narrow screens */
+.project-layout { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; }
+.project-sidebar {
+  flex: 1 1 280px;
+  background: var(--white);
+  border: 1px solid var(--silver);
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.project-main { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 36px; }
+
+.project-icon {
+  width: 64px; height: 64px;
+  border-radius: 16px;
+  background: var(--lime);
+  color: var(--lime-text);
+  display: flex; align-items: center; justify-content: center;
+}
+.fact { display: flex; flex-direction: column; gap: 6px; }
+.fact-label { font-size: 0.8rem; font-weight: 600; color: var(--olive); text-transform: uppercase; letter-spacing: 0.06em; }
+.status {
+  align-self: flex-start;
+  background: var(--lime);
+  color: var(--lime-text);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.sidebar-btn { text-align: center; }
+.tool-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tool-tags span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  background: var(--page);
+  border: 1px solid var(--silver);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.project-intro { display: flex; flex-direction: column; gap: 14px; }
+/* Longer write-ups on a project page */
+.project-section { display: flex; flex-direction: column; gap: 12px; }
+.project-section h2 { font-size: 1.8rem; margin: 0; }
+.project-section p { margin: 0; color: var(--muted); line-height: 1.7; }
+.project-intro h1 { font-size: 3rem; line-height: 1.08; margin: 0; letter-spacing: -0.02em; }
+
+/* Screenshot boxes (an <img class="shot"> works here too) */
+.shot {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  background: var(--cool-gray);
+  border: 1px solid var(--silver);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  object-fit: cover;
+}
+.shot-main { aspect-ratio: 16 / 9; border-radius: 18px; }
+/* Supporting pictures: a justified row. Each link's flex-grow is its image's width/height (--ar),
+   so pictures in the same row end up the same height and none get letterboxed or cropped. */
+.shot-grid { display: flex; flex-wrap: wrap; gap: 16px; margin-top: -16px; }
+.shot-grid a { flex: var(--ar) 1 calc(var(--ar) * 160px); min-width: 0; }
+.shot-grid img.shot { width: 100%; height: auto; aspect-ratio: auto; }
+/* Real screenshots: the big one keeps its own shape; small ones fit inside their box without cropping */
+img.shot { display: block; background: var(--white); object-fit: contain; }
+img.shot-main { aspect-ratio: auto; height: auto; }
+.shot-grid a, .project-main > a { display: block; }
+
+/* Numbered highlights: 01, 02, 03 drawn with a CSS counter */
+.highlights { list-style: none; margin: 16px 0 0; padding: 0; border-top: 1px solid var(--silver); counter-reset: hl; }
+.highlights li {
+  counter-increment: hl;
+  display: flex; gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--silver);
+}
+.highlights li::before {
+  content: "0" counter(hl);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.4rem; font-weight: 700;
+  color: var(--olive);
+  min-width: 36px;
+}
+
+.project-nav {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  border-top: 1px solid var(--silver);
+  padding-top: 28px;
+}
+.project-nav a { font-weight: 600; text-decoration: none; color: var(--muted); }
+.project-nav a:last-child { color: var(--forest); }
+
+@media (max-width: 768px) {
+  .project-intro h1 { font-size: 2.2rem; }
+}
