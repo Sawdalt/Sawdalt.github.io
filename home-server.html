@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Server & Remote Dev Environment | Sawyer Dalton</title>
+  <meta name="description" content="How I turned an old PC into an Ubuntu Server for a game server and remote C development.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Same stylesheet as the home page; project page styles are at the bottom of it -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER: every link goes back to the home page ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Sawyer Dalton</a>
+      <nav aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="resume.pdf" class="btn btn-primary" download>Résumé PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container project-page">
+    <a href="index.html" class="back-link">← Home</a>
+
+    <div class="project-layout">
+
+      <!-- ===== SIDEBAR: quick facts about the project ===== -->
+      <aside class="project-sidebar" aria-label="Project details">
+        <div class="project-icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"></rect><rect x="3" y="13" width="18" height="7" rx="2"></rect><path d="M7 7.5h.01M7 16.5h.01"></path></svg></div>
+        <div class="fact">
+          <span class="fact-label">Status</span>
+          <span class="status"><span class="dot" aria-hidden="true"></span>Running</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Role</span>
+          <span>Solo · design, setup, maintenance</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Built with</span>
+          <div class="tool-tags">
+            <span>Ubuntu Server</span>
+            <span>Tailscale</span>
+            <span>playit.gg</span>
+            <span>SSH</span>
+            <span>VS Code Remote</span>
+            <span>C</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ===== MAIN CONTENT ===== -->
+      <div class="project-main">
+        <div class="project-intro">
+          <span class="tag">systems</span>
+          <h1>Home Server &amp; Remote Development Environment</h1>
+        </div>
+
+        <!-- Write-up sections, each followed by the pictures that go with it (click any image to open it full size) -->
+
+        <section class="project-section">
+          <h2>Building a Linux Home Server</h2>
+          <p>My home server is an ongoing personal project that I regularly expand and develop. I initially set it up using an old desktop computer running Ubuntu, with the goal of creating a central Linux environment where I could develop and run programs. This gave me access to a dedicated Linux system without needing to run it directly on my personal devices.</p>
+        </section>
+
+        <a href="images/home-server/server-terminal.png" target="_blank" rel="noopener"><img src="images/home-server/server-terminal.png" class="shot shot-main" alt="Ubuntu 24.04 server login screen with system load, disk and memory usage" loading="lazy"></a>
+
+        <section class="project-section">
+          <h2>Remote Access and Networking</h2>
+          <p>By integrating Tailscale, I can securely connect to my home server through SSH from any of my devices. This allows me to remotely develop and run programs on the server while using Tailscale's built-in SSH authentication. This setup provides convenient access to my Linux environment without needing to expose SSH directly to the public internet.</p>
+        </section>
+
+        <div class="shot-grid">
+          <a style="--ar: 4.91" href="images/home-server/vscode-remote-ssh.png" target="_blank" rel="noopener"><img src="images/home-server/vscode-remote-ssh.png" class="shot" alt="VS Code Remote - SSH extension, used to develop on the server" loading="lazy"></a>
+        </div>
+
+        <section class="project-section">
+          <h2>Minecraft Server Hosting and Security</h2>
+          <p>I later expanded the server to host three Minecraft servers simultaneously: a vanilla creative server, a vanilla survival server, and a modded survival server. Rather than exposing ports directly on my home network, I opted to use a playit.gg tunnel to provide external access. Combined with firewall rules on the host machine, this provides separate layers of network security while allowing others to connect to the Minecraft servers.</p>
+        </section>
+
+        <div class="shot-grid">
+          <a style="--ar: 2.47" href="images/home-server/amp-dashboard.png" target="_blank" rel="noopener"><img src="images/home-server/amp-dashboard.png" class="shot" alt="AMP game server panel showing four Minecraft server instances, three running" loading="lazy"></a>
+          <a style="--ar: 1.96" href="images/home-server/playit-tunnels.png" target="_blank" rel="noopener"><img src="images/home-server/playit-tunnels.png" class="shot" alt="playit.gg dashboard listing tunnels for the Minecraft servers" loading="lazy"></a>
+        </div>
+
+        <section>
+          <h2>Highlights</h2>
+          <ol class="highlights">
+            <li>Converted an old PC into an Ubuntu Server host that runs a multiplayer game server and a remote Unix development environment.</li>
+            <li>Gave up to 20 concurrent players access through a playit.gg tunnel open to any whitlisted player routed to my domain, with no ports opened on my home network.</li>
+            <li>Write, compile and run C programs on the server from any device using SSH over Tailscale with VS Code Remote SSH.</li>
+          </ol>
+        </section>
+
+        <!-- Previous / next project, so visitors can move between project pages -->
+        <nav class="project-nav" aria-label="More projects">
+          <a href="academic-projects.html">← Team Game &amp; Robot</a>
+          <a href="ai-workflow.html">AI-Assisted Workflow →</a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container footer">© 2026 Sawyer Dalton</footer>
+</body>
+</html>

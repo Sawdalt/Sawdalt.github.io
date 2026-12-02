@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Assisted Development Workflow | Sawyer Dalton</title>
+  <meta name="description" content="A staged, human-approved workflow for building software with AI, used to build three Minecraft mods.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Same stylesheet as the home page; project page styles are at the bottom of it -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER: every link goes back to the home page ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Sawyer Dalton</a>
+      <nav aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="resume.pdf" class="btn btn-primary" download>Résumé PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container project-page">
+    <a href="index.html" class="back-link">← Home</a>
+
+    <div class="project-layout">
+
+      <!-- ===== SIDEBAR: quick facts about the project ===== -->
+      <aside class="project-sidebar" aria-label="Project details">
+        <div class="project-icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1.5"></rect><rect x="15" y="15" width="6" height="6" rx="1.5"></rect><path d="M9 6h4a3 3 0 0 1 3 3v6"></path></svg></div>
+        <div class="fact">
+          <span class="fact-label">Role</span>
+          <span>Solo · workflow design and mod development</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Built with</span>
+          <div class="tool-tags">
+            <span>Claude AI</span>
+            <span>Java</span>
+            <span>NeoForge 1.21.1</span>
+            <span>IntelliJ IDEA</span>
+          </div>
+        </div>
+        <a href="https://github.com/Sawdalt" class="btn btn-primary sidebar-btn" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+      </aside>
+
+      <!-- ===== MAIN CONTENT ===== -->
+      <div class="project-main">
+        <div class="project-intro">
+          <span class="tag">software</span>
+          <h1>AI-Assisted Development Workflow</h1>
+        </div>
+
+<!-- Write-up sections, each followed by the pictures that go with it (click any image to open it full size) -->
+
+        <section class="project-section">
+          <h2>AI-Assisted Mod Development</h2>
+          <p>This is a relatively recent personal project that I developed for my own use and to enjoy with friends. Having previously created Minecraft mods without AI assistance, I wanted to experiment with using AI as a development tool and compare the time required between traditional and AI-assisted development. Based on my experience, a mod that would traditionally take me around 35 hours to develop took approximately 8 hours using the AI-assisted workflow. This is of course an estimate.</p>
+        </section>
+
+        <a href="images/ai-workflow/modrinth-page.png" target="_blank" rel="noopener"><img src="images/ai-workflow/modrinth-page.png" class="shot shot-main" alt="Modrinth project page for Sawdal's Ender Dragon Overhaul" loading="lazy"></a>
+
+        <section class="project-section">
+          <h2>Design and Documentation</h2>
+          <p>After experimenting with several different approaches, I found that a two-stage development process worked best. The first stage focuses on design and documentation, where I establish exactly what the mod should do and how the code should work. I build a detailed design document covering the intended functionality and implementation plan before writing any code. I found that spending additional time planning in this stage significantly improved the efficiency of the implementation stage.</p>
+        </section>
+
+        <div class="shot-grid">
+          <a style="--ar: 3.45" href="images/ai-workflow/requirements-spec.png" target="_blank" rel="noopener"><img src="images/ai-workflow/requirements-spec.png" class="shot" alt="Requirements specification document for the Wither Overhaul mod" loading="lazy"></a>
+        </div>
+
+        <section class="project-section">
+          <h2>AI-Assisted Implementation and Testing</h2>
+          <p>The second stage focuses on implementing the design. I typically start a new AI conversation and provide it with the design document from the previous stage. This helps keep the implementation focused and avoids carrying over unnecessary context from the planning process. I then have the AI work through the implementation plan in small steps, allowing me to review, test, and modify the code as development progresses. This creates an iterative development cycle that continues until the mod functions as intended.</p>
+        </section>
+
+        <div class="shot-grid">
+          <a style="--ar: 1.51" href="images/ai-workflow/dragon-fire.jpg" target="_blank" rel="noopener"><img src="images/ai-workflow/dragon-fire.jpg" class="shot" alt="The Ender Dragon fire head attacking in phase one" loading="lazy"></a>
+          <a style="--ar: 1.52" href="images/ai-workflow/dragon-lightning.jpg" target="_blank" rel="noopener"><img src="images/ai-workflow/dragon-lightning.jpg" class="shot" alt="Ender Dragon boss fight from my mod, with the lightning head striking the arena" loading="lazy"></a>
+        </div>
+
+        <section>
+          <h2>Highlights</h2>
+          <ol class="highlights">
+            <li>Developed three minecraft mods at an accelerated pace with an additional amount of documentation.</li>
+            <li>Wrote the design stage to specify a primary and a fallback implementation strategy, plus test cases, for every component.</li>
+            <li>Used the workflow to build 3 Minecraft mods on NeoForge 1.21.1, each extending minecafts exiting code instead of starting from scratch.</li>
+          </ol>
+        </section>
+
+        <!-- Previous / next project, so visitors can move between project pages -->
+        <nav class="project-nav" aria-label="More projects">
+          <a href="home-server.html">← Home Server</a>
+          <a href="academic-projects.html">Team Game &amp; Robot →</a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container footer">© 2026 Sawyer Dalton</footer>
+</body>
+</html>

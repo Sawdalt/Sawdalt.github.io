@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Game & Line-Following Robot | Sawyer Dalton</title>
+  <meta name="description" content="Team-based academic projects: gameplay algorithms for a C# game and software for a line-following robot.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Same stylesheet as the home page; project page styles are at the bottom of it -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER: every link goes back to the home page ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Sawyer Dalton</a>
+      <nav aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="resume.pdf" class="btn btn-primary" download>Résumé PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container project-page">
+    <a href="index.html" class="back-link">← Home</a>
+
+    <div class="project-layout">
+
+      <!-- ===== SIDEBAR: quick facts about the project ===== -->
+      <aside class="project-sidebar" aria-label="Project details">
+        <div class="project-icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="4"></rect><path d="M7 11v3M5.5 12.5h3M15.5 12h.01M18 13.5h.01"></path></svg></div>
+        <div class="fact">
+          <span class="fact-label">Status</span>
+          <span class="status"><span class="dot" aria-hidden="true"></span>Completed</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Role</span>
+          <span>Team member · gameplay algorithms and robot software</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Built with</span>
+          <div class="tool-tags">
+            <span>C#</span>
+            <span>Unity</span>
+            <span>Arduino</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ===== MAIN CONTENT ===== -->
+      <div class="project-main">
+        <div class="project-intro">
+          <span class="tag">academic</span>
+          <h1>Team Game &amp; Line-Following Robot</h1>
+        </div>
+
+        <!-- ===== GAME: before the pictures ===== -->
+        <section class="project-section">
+          <h2>2D Procedural Dungeon Crawler</h2>
+          <p>This project was completed as part of a group assignment, using an Agile development approach. We developed a 2D dungeon crawler featuring procedurally generated rooms and progressively increasing difficulty.</p>
+          <p>My primary responsibility was designing and implementing algorithms for different game mechanics. One example was an algorithm that ranked room difficulty based on its position relative to the starting room. Each room was counted as a unit within a tile array, with a mathematical formula used to calculate its rank. This allowed the game to assign increasing difficulty as the player progressed further through the dungeon. I implemented these algorithms in C#, which was a new programming language for me at the time.</p>
+          <p>We used Git for version control and managed our development progress through ScrumWise, using sprint-based development to organise tasks and track progress. As part of the course, team members rotated the role of Scrum Master between sprints, giving me experience with sprint planning, team coordination, and Agile project management.</p>
+        </section>
+
+        <!-- Screenshots: click any image to open it full size -->
+        <a href="images/academic/dungeon-pause-menu.jpg" target="_blank" rel="noopener"><img src="images/academic/dungeon-pause-menu.jpg" class="shot shot-main" alt="Pause menu of the team-built dungeon game in Unity" loading="lazy"></a>
+        <div class="shot-grid">
+          <a style="--ar: 1.67" href="images/academic/grid-movement-code.png" target="_blank" rel="noopener"><img src="images/academic/grid-movement-code.png" class="shot" alt="C# grid movement script for the game open in Visual Studio" loading="lazy"></a>
+          <a style="--ar: 0.90" href="images/academic/robot.jpg" target="_blank" rel="noopener"><img src="images/academic/robot.jpg" class="shot" alt="The line-following robot on its test track" loading="lazy"></a>
+          <a style="--ar: 0.75" href="images/academic/robot-with-me.jpg" target="_blank" rel="noopener"><img src="images/academic/robot-with-me.jpg" class="shot" alt="Me with the line-following robot and its track" loading="lazy"></a>
+        </div>
+
+        <!-- ===== ROBOT: after the pictures, before the highlights ===== -->
+        <section class="project-section">
+          <h2>Line-Following and Sumo Robot</h2>
+          <p>This project involved developing an Arduino-based robot capable of completing two different challenges. The first was navigating a black maze by following a white line, while the second involved competing in a sumo-style match, where the objective was to push an opposing robot out of a designated ring.</p>
+          <p>Working with limited physical resources, our group designed, built, and programmed the robot to compete against other teams in the class. My primary responsibility was software development, including implementing the robot's movement and control logic. I also contributed to sensor integration and positioning, using infrared sensors to detect and follow the white line and ultrasonic sensors to detect opposing robots and obstacles.</p>
+          <p>Due to the project's hardware and resource constraints, we managed our software locally, maintaining a physical backup on a USB drive. This required us to coordinate software changes and manage project versions within the group.</p>
+        </section>
+
+        <section>
+          <h2>Highlights</h2>
+          <ol class="highlights">
+            <li>Designed and implemented gameplay algorithms for a team-built C# game, including a room difficulty generator.</li>
+            <li>Handled software design and coding for a team-built line-following robot in Arduino.</li>
+          </ol>
+        </section>
+
+        <!-- Previous / next project, so visitors can move between project pages -->
+        <nav class="project-nav" aria-label="More projects">
+          <a href="ai-workflow.html">← AI-Assisted Workflow</a>
+          <a href="home-server.html">Home Server →</a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container footer">© 2026 Sawyer Dalton</footer>
+</body>
+</html>
